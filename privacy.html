@@ -16,7 +16,7 @@
 </ul>
 
 <h2>Where data is stored</h2>
-<p>Account details, the upload queue and the index of uploaded files are stored in the app's private storage on the phone. Uploaded files are stored in the user's own Google Drive accounts. Access tokens are kept in memory and managed by Google Play services; they are never written to logs or sent anywhere except to Google's APIs.</p>
+<p>Account details, the upload queue and the index of uploaded files are stored in the app's private storage on the phone. Uploaded files are stored in the user's own Google Drive accounts. Access tokens are kept in memory and managed by Google Play services. For accounts linked through the browser (accounts not added to the phone), the app also keeps a Google refresh token, encrypted with a key held in the phone's Android Keystore. Tokens are never written to logs or sent anywhere except to Google's APIs. Removing an account from the app deletes its stored token; you can also revoke access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
 <h2>Sharing</h2>
 <p>The app does not send any data to its developer or to any third party, contains no analytics, advertising or tracking, and does not sell or transfer any data. The only network traffic is to Google's sign-in and Google Drive APIs.</p>
